@@ -1,8 +1,27 @@
 // movement setting
 let creaturesCount=0;
+let creaturesFocus;
 let x = 0;
 let y = 0;
 let step = 50;
+
+let creaturesPositions= [ 
+[0,0],
+[0,0],
+[0,0],
+[0,0],
+[0,0],
+[0,0],
+];
+
+$("#MC1").on("click", function() { 
+  console.log("hmove creatureey");
+  creaturesFocus="item1";
+});
+$("#MC2").on("click", function() { 
+  console.log("hmove creatureey");
+  creaturesFocus="item2";
+});
 
 
 // .click(...) runs this function when the Add button is clicked.
@@ -22,7 +41,7 @@ $("#add-button").click(function () {
     else {
         // HTML inside $(...) creates a new element, not yet on the page.
         creaturesCount=creaturesCount+1;
-        let item = $("<div id='item"+creaturesCount+"'></div>");
+        let item = $("<div class='items' id='item"+creaturesCount+"'></div>");
         item.css("background-color", objectColor);
         // .text(...) sets its label literally, including < and >.
         item.text(label);
@@ -73,6 +92,6 @@ $("#items").keydown(function (event) {
     if (y < 0) { y = 0; }
     if (y > maxY) { y = maxY; }
 
-    $("#item").css("left", x);
-    $("#item").css("top", y);
+    $("#"+creaturesFocus).css("left", x);
+    $("#"+creaturesFocus).css("top", y);
 });

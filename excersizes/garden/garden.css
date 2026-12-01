@@ -27,3 +27,4 @@ input, select { padding: 10px; border: 1px solid #888; max-width: 100%; }
 
 
 #items>div {position: absolute; height: 50px; width: 50px; background: #f7f7f5; overflow-wrap: anywhere; border: 1px dotted rgb(251, 255, 242); }
+

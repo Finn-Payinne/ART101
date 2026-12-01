@@ -75,41 +75,41 @@ $("#castle-button").click(function () {
 
 /* LAB 6 Mouse enters a html element and text will appear
  */
-$("#leon").mousedown(function () {
+$("#leon").dblclick(function () {
     alert("Leon Kennedy: Government Agent, survivor of the Raccoon City Incident. Recently assigned to protect the Presidents daughter, Ashley Graham, who has been kidnapped by a mysterious community in rural spain. Something's off about this place...");
 });
-$("#flash").mousedown(function () {
+$("#flash").dblclick(function () {
     alert("A trusty Flash Grenade. You'll need this later, they're sentitive to light.")
 })
-$("#barrel").mousedown(function () {
+$("#barrel").dblclick(function () {
     alert("Woah! Careful where you shoot that thing! This barrel is full of highly flameable chemicals, ready to burst at a single spark.")
 })
 
-$("#rocket").mousedown(function () {
+$("#rocket").dblclick(function () {
     alert("A classic Rocket-Launcher, some say the ammo on this bad boy is infinite... Only one way to find out.")
 })
 
-$("#ganados").mousedown(function () {
+$("#ganados").dblclick(function () {
     alert("'Ganados', locals of Valdabos, Spain. They seem to have been infected with some sort of virus. Perhaps some variant of the G-virus? Be careful around them. ")
 })
 
-$("#castle-leon").mousedown(function () {
+$("#castle-leon").dblclick(function () {
     alert("Hm. Leon seems to have lost his jacket...")
 })
 
-$("#ashley").mousedown(function () {
+$("#ashley").dblclick(function () {
     alert("Ashley Graham, the Presidents daughter abducted by the Los Illuminados cult on her way home from college. She's concerned that her father only sent one guy to rescue her, but she trusts Leon.")
 })
 
-$("#castle-ganados").mousedown(function () {
+$("#castle-ganados").dblclick(function () {
     alert("Zealots, the castle followers of Osmund Saddler and his cult. They are equipped with better weapons than the local infected ganados of Valdabos, be careful.")
 })
 
-$("#ammo").mousedown(function () {
+$("#ammo").dblclick(function () {
     alert("A box of handgun ammo x15! A useful find in the echoing halls of the castle, if only it wasn't surrounded by cultists...")
 })
 
-$("#crate").mousedown(function () {
+$("#crate").dblclick(function () {
     alert("A crate. Maybe there's an herb inside?")
 })
 

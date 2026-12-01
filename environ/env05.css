@@ -47,6 +47,8 @@ p {
     bottom: 0;
     left: 900px;
     height: 400px;
+    color:aliceblue;
+}
 }
 
 body {
@@ -84,7 +86,7 @@ body {
 }
 
 
-/* body.castle-active #leon-stats {
+ body.castle-active #leon-stats {
     display:block;
     color: rgb(68, 51, 29);
     text-align: center;
@@ -97,35 +99,47 @@ body {
     display: block;
     max-width: 100%;
     height: auto;
+
 }
 
 .main .hover-button {
-    position: fixed;
-    top: 70%;
-    left: 30%;
+    position:absolute;
+    top: 75vh;
+    left: 30vh;
     transform: translate(-50%, -50%);
+    z-index: 1000;
 
     opacity: 0;
     transition: opacity 0.5s ease;
 
     padding: 1px 15px;
     border-width: 5px;
+    
     cursor: pointer;
-    background: rgb(184, 170, 143);
+    background:rgb(175, 209, 245);
+    
 }
+
+#leon-stats {
+    border: rgb(35, 51, 89) solid 5px;
+    
+}
+
 
 .main:hover .hover-button {
     opacity: 1;
     display: block;
-} */
+   
+} 
 
 #output {
-    background: rgb(49, 33, 2);
+    background: rgb(35, 51, 89);
     text-align: left;
     max-width: 200px;
     position: relative;
-    top: 60vh;
-    left: 10vh;
+    border-radius: 5%;
+    top:75vh;
+    left: 20vh;
     padding-left: 15px;
     z-index: 999;
 
@@ -217,9 +231,9 @@ body.castle-active #ashley {
     position: fixed;
     top: 0;
     left: 0;
-    color: beige;
-    border: rgb(86, 85, 84) solid 5px;
-    background: rgb(184, 170, 143);
+    color:rgb(255, 255, 255);
+    border: rgb(15, 3, 66) solid 5px;
+    background: rgb(35, 51, 89);
     width: 200px;
     height: 50px;
     font-size: medium;

@@ -76,7 +76,7 @@ p {
 }
 
 
- #leon-stats  {
+ #leon-stats .hover-button  {
     color: rgb(68, 51, 29);
     text-align: center;
     font-size: larger;
@@ -119,8 +119,7 @@ p {
     
 }
  /* SECOND ENVIRONMENT: CASTLE */
-.castle-style { 
-            }
+
             
 body.castle-active {
   background-image: url('images/residentevil-castle.jpg') ;
