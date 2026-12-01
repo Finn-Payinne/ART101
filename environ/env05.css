@@ -3,6 +3,7 @@ h2 {
     position: absolute;
     top: 100px;
     left: 110px;
+    max-height: 100px;
 }
 
 p {
@@ -181,6 +182,7 @@ body.castle-active #bro {
     top: 110px;
     left: 60px;
     font-size: x-large;
+    max-height: 110px;
 
 }
 
