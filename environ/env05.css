@@ -1,9 +1,9 @@
 h2 {
     color: rgb(255, 255, 255);
-    position: absolute;
+    position: relative;
     top: 100px;
     left: 110px;
-    max-height: 100px;
+    
 }
 
 p {
@@ -178,11 +178,11 @@ body.castle-active #bro {
     display:block;
     opacity: 1;
     color: rgb(255, 255, 255);
-    position: absolute;
+    position: relative;
     top: 110px;
     left: 60px;
     font-size: x-large;
-    max-height: 110px;
+   
 
 }
 
