@@ -7,7 +7,7 @@ let environmentElements = ["leon", "flash grenade", "infinite rocket-launcher", 
 let mainEntity = {
     name: "Leon S. Kennedy",
     type: "soft border",
-    moods: ["witty", "tired", "hurt", "invigorated", "curious", "pain"],
+    moods: ["witty", "tired", "hurt", "invigorated", "curious", "pain", "worn out", "exasperated"],
     ammo: ["0", "30 bullets", "1 flash grenade", "infitine (rocket-launcher)", "2 (handgun)", "knife and 20 bullets (handgun)", "6 (shotgun) and 1 (magnum)", "15 (handgun) and 2 (grenade)"],
 
 
@@ -20,13 +20,13 @@ let count = 0;
 
 
 $("#leon-stats").click(function () {
-    count = count + 1;
+    
     let arrayPosition = count;
-    let currentMood = mainEntity.moods[arrayPosition];
-    let ammo = mainEntity.ammo[arrayPosition]
-    let environment = environmentElements[arrayPosition]
+    let currentMood = mainEntity.moods[count % mainEntity.moods.length];
+    let ammo = mainEntity.ammo[count % mainEntity.ammo.length]
+    let environment = environmentElements[count % environmentElements.length]
     let message = "<p>You checked on leon " + count + " times.</p>";
-
+count = count + 1;
     message = message + "<p>Name: " + mainEntity.name + ".</p>";
     message = message + "<p>Leon feels " + currentMood + ".</p>";
     message = message + "<p>Nearby: " + environment + ".</p>";
@@ -50,7 +50,7 @@ $("#castle-button").click(function () {
     $("#castle-output").html(message);
     $("#castle-environ").addClass("castle-style");
 
-    environmentElements = ["leon w/ shirt", "crate", "ammo", "castle ganados"];
+    environmentElements = ["leon without jacket", "Ashley", "crate", "ammo", "castle ganados"];
     count = 0;
     $("body").addClass("castle-active");
 

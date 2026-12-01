@@ -1,6 +1,6 @@
 h2 {
     color: rgb(255, 255, 255);
-    position: fixed;
+    position: absolute;
     top: 100px;
     left: 110px;
 }
@@ -13,13 +13,13 @@ p {
 }
 
 #flash {
-    position: fixed;
+    position: absolute;
     bottom: 130px;
     left: 150px;
 }
 
 #barrel {
-    position: fixed;
+    position: absolute;
     left: 700px;
     bottom: 60px;
     height: 300px;
@@ -27,14 +27,14 @@ p {
 
 #rocket {
     transform: rotate(30deg);
-    position: fixed;
+    position: absolute;
     bottom: 250px;
     left: 100px;
     height: 300px;
 }
 
 #leon {
-    position: fixed;
+    position: absolute;
     bottom: 0;
     left: 90px;
 
@@ -43,13 +43,13 @@ p {
 }
 
 #ganados {
-    position: fixed;
+    position: absolute;
     bottom: 0;
     left: 900px;
     height: 400px;
     color:aliceblue;
 }
-}
+
 
 body {
     margin: 0;
@@ -65,7 +65,7 @@ body {
     background-size: cover;
     background-position: center bottom;
     min-height: 100vh;
-    min-width: 100%;
+    min-width: 960px;
     background-attachment: fixed;
 
 
@@ -164,7 +164,7 @@ body.castle-active {
 
 body.castle-active #castle-leon {
     display:block;
-    position: fixed;
+    position: absolute;
     bottom: -250px;
     left: 150px;
     height: 900px;
@@ -177,7 +177,7 @@ body.castle-active #bro {
     display:block;
     opacity: 1;
     color: rgb(255, 255, 255);
-    position: fixed;
+    position: absolute;
     top: 110px;
     left: 60px;
     font-size: x-large;
@@ -187,7 +187,7 @@ body.castle-active #bro {
 body.castle-active #crate {
     display: block;
     opacity: 1;
-    position: fixed;
+    position: absolute;
     left: 700px;
     bottom: 60px;
     height: 300px;
@@ -196,7 +196,7 @@ body.castle-active #crate {
 body.castle-active #castle-ganados {
     display: block;
     opacity: 1;
-    position: fixed;
+    position: absolute;
     bottom: 0;
     left: 850px;
     height: 600px;
@@ -206,16 +206,16 @@ body.castle-active #castle-ganados {
 body.castle-active #ammo {
     display: block;
     opacity: 1;
-    position: fixed;
-    left: 830px;
-    top: 420px;
+    position: absolute;
+    left: 800px;
+    top: 400px;
     height: 50px;
 
 }
 
 body.castle-active #ashley {
     display:block;
-    position: fixed;
+    position: absolute;
     bottom: -150px;
     left: 10px;
     height: 700px;
@@ -267,9 +267,7 @@ body.castle-active h2 {
     display: none;
 }
 
-#leon-stats {
-    display: none;
-}
+
 
 #bro {
     display:none;
