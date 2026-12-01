@@ -64,6 +64,7 @@ body {
     background-image: url(images/residentevil.jpg);
     background-repeat: no-repeat;
     background-size: cover;
+    background-image: cover;
     background-position: center bottom;
     min-height: 100vh;
     min-width: 960px;
