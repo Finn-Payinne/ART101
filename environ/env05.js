@@ -20,13 +20,13 @@ let count = 0;
 
 
 $("#leon-stats").click(function () {
-    
+
     let arrayPosition = count;
     let currentMood = mainEntity.moods[count % mainEntity.moods.length];
     let ammo = mainEntity.ammo[count % mainEntity.ammo.length]
     let environment = environmentElements[count % environmentElements.length]
     let message = "<p>You checked on leon " + count + " times.</p>";
-count = count + 1;
+    count = count + 1;
     message = message + "<p>Name: " + mainEntity.name + ".</p>";
     message = message + "<p>Leon feels " + currentMood + ".</p>";
     message = message + "<p>Nearby: " + environment + ".</p>";

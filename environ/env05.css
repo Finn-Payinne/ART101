@@ -3,7 +3,7 @@ h2 {
     position: relative;
     top: 100px;
     left: 110px;
-    
+
 }
 
 p {
@@ -48,7 +48,7 @@ p {
     bottom: 0;
     left: 900px;
     height: 400px;
-    color:aliceblue;
+    color: aliceblue;
 }
 
 
@@ -88,13 +88,13 @@ body {
 }
 
 
- body.castle-active #leon-stats {
-    display:block;
+body.castle-active #leon-stats {
+    display: block;
     color: rgb(68, 51, 29);
     text-align: center;
-    font-size:medium;
+    font-size: medium;
     opacity: 1;
-    
+
 }
 
 .main {
@@ -105,7 +105,7 @@ body {
 }
 
 .main .hover-button {
-    position:absolute;
+    position: absolute;
     top: 75vh;
     left: 30vh;
     transform: translate(-50%, -50%);
@@ -116,23 +116,23 @@ body {
 
     padding: 1px 15px;
     border-width: 5px;
-    
+
     cursor: pointer;
-    background:rgb(175, 209, 245);
-    
+    background: rgb(175, 209, 245);
+
 }
 
 #leon-stats {
     border: rgb(35, 51, 89) solid 5px;
-    
+
 }
 
 
 .main:hover .hover-button {
     opacity: 1;
     display: block;
-   
-} 
+
+}
 
 #output {
     background: rgb(35, 51, 89);
@@ -140,7 +140,7 @@ body {
     max-width: 200px;
     position: relative;
     border-radius: 5%;
-    top:75vh;
+    top: 75vh;
     left: 20vh;
     padding-left: 15px;
     z-index: 999;
@@ -165,25 +165,25 @@ body.castle-active {
 
 
 body.castle-active #castle-leon {
-    display:block;
+    display: block;
     position: absolute;
     bottom: -250px;
     left: 150px;
     height: 900px;
     opacity: 1;
-    z-index:2;
+    z-index: 2;
 
 }
 
 body.castle-active #bro {
-    display:block;
+    display: block;
     opacity: 1;
     color: rgb(255, 255, 255);
     position: relative;
     top: 110px;
     left: 60px;
     font-size: x-large;
-   
+
 
 }
 
@@ -217,15 +217,15 @@ body.castle-active #ammo {
 }
 
 body.castle-active #ashley {
-    display:block;
+    display: block;
     position: absolute;
     bottom: -150px;
     left: 10px;
     height: 700px;
     opacity: 1;
     z-index: 1;
-    
-    
+
+
 }
 
 
@@ -234,7 +234,7 @@ body.castle-active #ashley {
     position: fixed;
     top: 0;
     left: 0;
-    color:rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
     border: rgb(15, 3, 66) solid 5px;
     background: rgb(35, 51, 89);
     width: 200px;
@@ -259,7 +259,7 @@ body.castle-active #flash {
 }
 
 body.castle-active #ganados {
-   display:none;
+    display: none;
 }
 
 body.castle-active #barrel {
@@ -273,37 +273,38 @@ body.castle-active h2 {
 
 
 #bro {
-    display:none;
+    display: none;
     position: fixed;
-    
+
 }
 
 #crate {
-    display:none;
+    display: none;
     position: fixed;
     bottom: 0
 }
 
 #castle-ganados {
-    display:none;
+    display: none;
     position: fixed;
     bottom: 0;
 }
 
 #ammo {
-    display:none;
+    display: none;
     position: fixed;
     top: 0
 }
 
- #ashley {
-    display:none;
+#ashley {
+    display: none;
 
 }
+
 #castle-leon {
     display: none;
 }
+
 #herb {
     display: none;
 }
-
