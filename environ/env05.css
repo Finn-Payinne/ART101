@@ -1,6 +1,6 @@
 h2 {
     color: rgb(255, 255, 255);
-    position: relative;
+    position: fixed;
     top: 100px;
     left: 110px;
 
